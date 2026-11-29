@@ -1,0 +1,17 @@
+{
+  "name": "penulis-blog-seo",
+  "displayName": "Penulis Blog SEO",
+  "version": "1.0.0",
+  "description": "Skill penulis artikel blog SEO berbahasa Indonesia: dari URL, catatan, atau topik jadi artikel natural lengkap dengan kolom CMS.",
+  "skills": ["./"],
+  "suggestedPrompts": [
+    "Tulis artikel SEO tentang mencatat pesanan WhatsApp ke Google Sheets",
+    "Tulis ulang artikel ini untuk blog saya: [tempel URL]",
+    "Jadikan catatan mentah ini panduan blog lengkap dengan FAQ schema"
+  ],
+  "author": { "name": "Pawang.dev", "url": "https://www.pawang.dev" },
+  "homepage": "https://www.pawang.dev",
+  "repository": "https://github.com/pawang-dev/pawang-seo-blog-writer",
+  "license": "MIT",
+  "keywords": ["seo", "blog", "bahasa-indonesia", "content-marketing", "faq-schema"]
+}

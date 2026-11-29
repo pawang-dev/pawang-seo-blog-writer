@@ -1,0 +1,18 @@
+{
+  "name": "pawang-dev",
+  "owner": {
+    "name": "Pawang.dev",
+    "url": "https://www.pawang.dev"
+  },
+  "plugins": [
+    {
+      "name": "penulis-blog-seo",
+      "source": "./",
+      "description": "Skill penulis artikel blog SEO berbahasa Indonesia dengan kolom CMS lengkap.",
+      "category": "content"
+    }
+  ],
+  "metadata": {
+    "description": "Skill dan plugin Pawang.dev untuk konten, SEO, dan otomasi."
+  }
+}
