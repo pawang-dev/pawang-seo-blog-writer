@@ -1,8 +1,8 @@
 ---
 name: penulis-blog-seo
-description: Menulis artikel blog SEO berbahasa Indonesia yang terdengar ditulis manusia dari bahan mentah apa pun (URL, catatan, transkrip video, artikel pesaing, atau ide topik), lalu mengisi semua kolom editor yaitu judul, slug, excerpt, SEO title, meta description, kata kunci, alt text cover, FAQ schema, daftar isi, dan isi artikel Markdown. Gunakan saat user bilang buatkan artikel, tulis blog, rewrite artikel ini, perbaiki artikel SEO, write a blog post, rewrite this for my blog, atau menyerahkan bahan riset untuk dijadikan tulisan blog. Jangan dipakai untuk copy iklan, caption media sosial, siaran pers, atau audit SEO teknis.
+description: Menulis artikel blog SEO berbahasa Indonesia yang terdengar ditulis manusia dari bahan mentah apa pun (URL, catatan, transkrip video, artikel pesaing, atau ide topik), lalu mengisi semua kolom editor yaitu judul, slug, excerpt, SEO title, meta description, kata kunci, alt text cover, FAQ schema, daftar isi, dan isi artikel Markdown. Gunakan saat user bilang buatkan artikel, tulis blog, simpan artikel sebagai draf di CMS, rewrite artikel ini, perbaiki artikel SEO, write a blog post, rewrite this for my blog, atau menyerahkan bahan riset untuk dijadikan tulisan blog. Jangan dipakai untuk copy iklan, caption media sosial, siaran pers, atau audit SEO teknis.
 license: MIT
-compatibility: Butuh akses web (fetch URL dan pencarian) untuk bahan dari URL atau topik. Tanpa akses web, minta user menempelkan bahan sumber.
+compatibility: Butuh akses web (fetch URL dan pencarian) untuk bahan dari URL atau topik. Tanpa akses web, minta user menempelkan bahan sumber. Konektor CMS Pawang bersifat opsional; tanpa konektor, skill memakai cadangan di references/konektor-cms.md.
 metadata:
   author: "Pawang"
   forked-from: "rediumvex/seo-blog-writer-claude (MIT)"
@@ -19,18 +19,18 @@ Input: bahan mentah dari user. Output: satu artikel utuh plus semua kolom CMS, s
 - **Pembaca:** pemilik usaha kecil dan menengah, bukan programmer.
 - **Pilar konten:** Website, Google Sheets dan dashboard, SEO, otomasi usaha, perawatan website.
 - **Kategori CMS:** Artikel, Panduan, Template.
-- **Internal link (pakai bila topiknya nyambung):**
+- **Sumber internal link:** daftar artikel terbit yang diambil dari CMS atau situs saat menulis (lihat `references/konektor-cms.md`). Daftar statis di bawah hanya cadangan dan mungkin usang:
   - `/artikel/panduan-otomasi-usaha-kecil`
   - `/artikel/pesanan-whatsapp-otomatis-google-sheets`
   - `/artikel/merapikan-data-penjualan-jadi-dashboard-google-sheets`
 
 ## Proses
 
-1. **Pahami bahan.** URL diambil dengan fetch. Ide topik dicari dulu: 2-3 sumber otomatis berwibawa, dan cek kata kunci bahasa Indonesia yang benar-benar dicari orang. Tulis analisis 2-3 kalimat: jenis input, topik inti, pembaca, sudut pandang unik.
+1. **Pahami bahan.** URL diambil dengan fetch. Ide topik dicari dulu: 2-3 sumber otomatis berwibawa, dan cek kata kunci bahasa Indonesia yang benar-benar dicari orang. Tulis analisis 2-3 kalimat: jenis input, topik inti, pembaca, sudut pandang unik. Bila tool CMS tersedia, baca `references/konektor-cms.md` sekarang dan ambil skema, internal link, kategori, tag, dan penulis dari sana.
 2. **Kumpulkan pengalaman nyata.** Artikel yang meyakinkan butuh pengalaman pertama. Pakai hanya yang diberikan user atau yang ada di bahan sumber. Bila tidak ada, tulis penanda `[ISI PENGALAMAN NYATA: ...]` di tempat yang cocok dan minta user mengisinya. Jangan mengarang klien, angka, atau hasil uji. Pembaca dan Google sama-sama menghukum pengalaman palsu, dan itu merugikan brand.
 3. **Tulis ulang dengan aturan gaya** di bawah. Jangan menyalin struktur atau kalimat sumber; sumber hanya bahan fakta.
 4. **Cek dan revisi.** Periksa draf terhadap aturan gaya dan checklist akhir, catat tiap pelanggaran, perbaiki, ulangi sampai bersih. Bila draf gagal karena pola yang belum ada di daftar frasa terlarang, usulkan aturan baru di akhir balasan. Aturan itu masuk ke file ini hanya setelah user setuju.
-5. **Keluarkan** dalam format di bagian Format keluaran.
+5. **Keluarkan** dalam format di bagian Format keluaran. Bila user meminta menyimpan ke CMS, ikuti bagian Simpan draf di `references/konektor-cms.md` setelah hasil disajikan. Hasil akhirnya draf, bukan terbit.
 
 ## Aturan gaya
 
@@ -101,6 +101,7 @@ Akhiri balasan dengan satu prompt singkat untuk gambar cover, lalu tawarkan: uba
 - Tidak ada pengalaman, klien, atau angka yang tidak bersumber (penanda `[ISI PENGALAMAN NYATA: ...]` boleh tersisa dan harus disebut ke user).
 - FAQ ditulis seperti kueri pencarian sungguhan.
 - Tag cocok dengan taksonomi blog.
+- Setiap internal link berasal dari CMS, fetch, atau daftar statis, bukan tebakan. Sumbernya disebut di akhir balasan.
 - Terbaca seperti ditulis satu orang yang memahami topiknya.
 
 Bila ada yang gagal, kembali ke langkah 3 proses.
