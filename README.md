@@ -26,13 +26,43 @@ Satu prompt menghasilkan:
 
 ## Instalasi
 
+Pilih sesuai agent yang kamu pakai.
+
+**Claude Code**
+
+```
+/plugin marketplace add pawang-dev/pawang-seo-blog-writer
+/plugin install penulis-blog-seo@pawang-dev
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add pawang-dev/pawang-seo-blog-writer
+codex plugin add penulis-blog-seo@pawang-dev
+```
+
+**Antigravity CLI (agy)**
+
+```bash
+agy plugin install https://github.com/pawang-dev/pawang-seo-blog-writer
+```
+
+**Agent lain (universal, lewat [skills](https://github.com/vercel-labs/skills))**
+
+```bash
+npx skills add pawang-dev/pawang-seo-blog-writer
+```
+
+**Manual**
+
 Nama folder harus sama dengan `name` di `SKILL.md`, yaitu `penulis-blog-seo`.
 
 ```bash
 git clone https://github.com/pawang-dev/pawang-seo-blog-writer.git ~/.claude/skills/penulis-blog-seo
 ```
 
-Restart Claude Code. Skill aktif otomatis saat kamu meminta artikel blog.
+Restart agent setelah instalasi. Skill aktif otomatis saat kamu meminta artikel blog.
 
 ## Contoh pemakaian
 
@@ -51,6 +81,10 @@ Ini catatan mentah saya: [tempel catatan]. Jadikan panduan.
 ## Menyesuaikan untuk blog kamu
 
 Buka `SKILL.md` dan ubah bagian **Konfigurasi blog**: nama penulis, sapaan, pembaca, pilar konten, kategori, dan daftar internal link. Aturan gaya dan format keluaran berlaku untuk blog apa pun.
+
+## Catatan untuk pengelola repo
+
+`SKILL.md` adalah satu-satunya sumber isi skill dan sengaja berada di root. Manifest plugin (`.claude-plugin/`, `plugin.json`) hanya menunjuk ke sana lewat `skills: ["./"]`. Saat mengubah versi, samakan `version` di `plugin.json` dan `.claude-plugin/plugin.json`.
 
 ## Atribusi dan lisensi
 
