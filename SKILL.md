@@ -18,6 +18,7 @@ Input: bahan mentah dari user. Output: satu artikel utuh plus semua kolom CMS, s
 - **Sapaan pembaca:** "kamu".
 - **Pembaca:** pemilik usaha kecil dan menengah, bukan programmer.
 - **Pilar konten:** Website, Google Sheets dan dashboard, SEO, otomasi usaha, perawatan website.
+- **Silo:** satu kategori di taksonomi CMS = satu silo. Lima pilar konten di atas adalah topik silo yang diharapkan.
 - **Kategori CMS:** Artikel, Panduan, Template.
 - **Sumber internal link:** daftar artikel terbit yang diambil dari CMS atau situs saat menulis (lihat `references/konektor-cms.md`). Daftar statis di bawah hanya cadangan dan mungkin usang:
   - `/artikel/panduan-otomasi-usaha-kecil`
@@ -61,6 +62,19 @@ Alasannya: pembaca cepat bosan pada tulisan yang ritmenya datar, kata-katanya am
 
 **Kerangka sandwich.** Pembuka dan semua subjudul H2 ditulis tajam dan spesifik, bukan generik ("Cara Memilih Hosting yang Tidak Bikin Menyesal", bukan "Tips Memilih Hosting"). Paragraf penutup berisi langkah konkret atau pendapat tegas, bukan "selamat mencoba".
 
+## Internal link berbasis silo
+
+Tujuannya otoritas topikal: artikel dalam satu kategori saling menguatkan. Silo adalah alat perencanaan, bukan dogma.
+
+1. Tentukan silo artikel dari kategorinya.
+2. Tautkan ke halaman pilar silo itu dengan teks jangkar deskriptif.
+3. Tautkan ke 2-3 artikel pendukung sekategori yang paling relevan.
+4. Tautan lintas silo maksimal satu, dan hanya bila menolong pembaca.
+5. Bila silo belum punya pilar, katakan itu dan sarankan pilar yang perlu ditulis. Jangan menautkan ke pilar yang belum ada.
+6. Di akhir balasan, beri **saran tautan balik**: artikel lama (pilar dan pendukung) yang sebaiknya menautkan ke artikel baru, lengkap dengan teks jangkar. Skill tidak mengubah artikel lama.
+
+Cara mengambil kategori, pilar, dan artikel pendukung dari CMS ada di `references/konektor-cms.md`.
+
 ## Struktur dan panjang
 
 Alur: **Hook** (klaim tak terduga, angka mengejutkan, atau keluhan yang dikenali pembaca; tanpa basa-basi) → **Janji** (satu kalimat: apa yang pembaca dapat) → **Isi** (3-7 H2, tiap bagian berisi satu poin dan isi yang bisa langsung dipraktikkan) → **Penutup** (apa yang dilakukan selanjutnya).
@@ -101,6 +115,7 @@ Akhiri balasan dengan satu prompt singkat untuk gambar cover, lalu tawarkan: uba
 - Tidak ada pengalaman, klien, atau angka yang tidak bersumber (penanda `[ISI PENGALAMAN NYATA: ...]` boleh tersisa dan harus disebut ke user).
 - FAQ ditulis seperti kueri pencarian sungguhan.
 - Tag cocok dengan taksonomi blog.
+- Artikel punya satu silo, satu tautan ke pilar (atau catatan bahwa pilar belum ada), 2-3 tautan pendukung, dan saran tautan balik.
 - Setiap internal link berasal dari CMS, fetch, atau daftar statis, bukan tebakan. Sumbernya disebut di akhir balasan.
 - Terbaca seperti ditulis satu orang yang memahami topiknya.
 
