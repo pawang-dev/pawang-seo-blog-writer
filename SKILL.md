@@ -19,7 +19,8 @@ Input: bahan mentah dari user. Output: satu artikel utuh plus semua kolom CMS, s
 - **Pembaca:** pemilik usaha kecil dan menengah, bukan programmer.
 - **Pilar konten:** Website, Google Sheets dan dashboard, SEO, otomasi usaha, perawatan website.
 - **Silo:** satu kategori di taksonomi CMS = satu silo. Lima pilar konten di atas adalah topik silo yang diharapkan.
-- **Kategori CMS:** Artikel, Panduan, Template.
+- **Jenis konten:** Artikel, Panduan, Template.
+- **Layanan:** tidak diisi skill. Pengguna yang mengisinya sendiri.
 - **Sumber internal link:** daftar artikel terbit yang diambil dari CMS atau situs saat menulis (lihat `references/konektor-cms.md`). Daftar statis di bawah hanya cadangan dan mungkin usang:
   - `/artikel/panduan-otomasi-usaha-kecil`
   - `/artikel/pesanan-whatsapp-otomatis-google-sheets`
@@ -90,7 +91,7 @@ Beri tiap bagian di bawah ini dalam blok kode sendiri supaya mudah disalin. Sert
 1. **Judul post (H1):** spesifik, berorientasi manfaat, 50-65 karakter, tanpa clickbait.
 2. **Slug:** huruf kecil, kata dipisah tanda hubung, tanpa kata sambung tak perlu, memuat kata kunci utama.
 3. **Excerpt:** 2-3 kalimat, 120-160 karakter.
-4. **Kategori dan tag:** satu kategori dari konfigurasi, 5-10 tag.
+4. **Kategori dan tag:** satu kategori dan 2-4 tag, semuanya dari yang sudah ada. Halaman kategori dan tag noindex bila belum punya 5 artikel, jadi jangan menambah term sembarangan. Term baru hanya bila benar-benar perlu, dengan deskripsi SEO (lihat `references/konektor-cms.md`).
 5. **SEO title:** maks. 60 karakter, memuat kata kunci utama.
 6. **Meta description:** maks. 160 karakter, kata kunci utama, manfaat jelas, ajakan bila muat.
 7. **Kata kunci fokus:** 1 utama + 2-3 variasi long-tail, dipisah koma.
@@ -114,7 +115,7 @@ Akhiri balasan dengan satu prompt singkat untuk gambar cover, lalu tawarkan: uba
 - Setiap H2 punya poin yang bisa dipraktikkan.
 - Tidak ada pengalaman, klien, atau angka yang tidak bersumber (penanda `[ISI PENGALAMAN NYATA: ...]` boleh tersisa dan harus disebut ke user).
 - FAQ ditulis seperti kueri pencarian sungguhan.
-- Tag cocok dengan taksonomi blog.
+- Kategori satu, tag 2-4, semuanya relevan. Term baru punya deskripsi SEO dan peringatan noindex.
 - Artikel punya satu silo, satu tautan ke pilar (atau catatan bahwa pilar belum ada), 2-3 tautan pendukung, dan saran tautan balik.
 - Setiap internal link berasal dari CMS, fetch, atau daftar statis, bukan tebakan. Sumbernya disebut di akhir balasan.
 - Terbaca seperti ditulis satu orang yang memahami topiknya.
