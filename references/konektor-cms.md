@@ -48,7 +48,7 @@ Jalankan hanya bila user meminta menyimpan ke CMS ("simpan sebagai draf", "masuk
 1. Petakan tiap kolom keluaran ke field skema. Kolom yang tidak punya field padanan ditampilkan ke user, tidak dibuang diam-diam.
 2. Cek format field isi artikel pada skema. Bila bukan Markdown, konversi sesuai format field itu, atau tanya user bila ragu.
 3. Pastikan slug belum dipakai lewat `Search Content`. Bila bentrok, ganti slug dan sebut perubahannya.
-4. Panggil `Create Content` dengan status draf. Jangan menerbitkan. Field Layanan tidak diisi skill; pengguna yang mengisinya. Bila `Create Content` menolak karena Layanan wajib, pakai trik duplikat di bagian berikutnya.
+4. Pindai semua teks yang akan dikirim dari tanda pisah (U+2014 dan U+2013) dan perbaiki dulu. Panggil `Create Content` dengan status draf. Jangan menerbitkan. Field Layanan tidak diisi skill; pengguna yang mengisinya. Bila `Create Content` menolak karena Layanan wajib, pakai trik duplikat di bagian berikutnya.
 5. Verifikasi dengan `Get Content`, lalu laporkan ID, slug, dan field yang tidak terisi.
 6. Bila masih ada penanda `[ISI PENGALAMAN NYATA: ...]` di isi artikel, sebut itu di balasan: draf boleh disimpan, tetapi belum layak terbit.
 7. Cover dan alt text lewat `Upload Media` dan `Update Media Metadata` hanya bila user menyediakan gambar dan memintanya.
@@ -57,7 +57,7 @@ Jalankan hanya bila user meminta menyimpan ke CMS ("simpan sebagai draf", "masuk
 
 1. Pilih satu artikel terbit dari silo yang sama sebagai sumber.
 2. Panggil `Duplicate Content`; hasilnya draf.
-3. Timpa semua field draf itu dengan hasil tulisan (judul, slug, excerpt, isi, SEO, FAQ, kategori, tag). Field Layanan dibiarkan seperti hasil duplikat.
+3. Timpa semua field draf itu dengan hasil tulisan (judul, slug, excerpt, isi, SEO, FAQ, kategori, tag), yang sudah bebas tanda pisah. Field Layanan dibiarkan seperti hasil duplikat.
 4. Verifikasi dengan `Get Content` bahwa tidak ada sisa isi artikel sumber, seperti cover, penulis, atau field lain yang lolos tertimpa.
 5. Di balasan, sebut artikel sumbernya dan beri catatan bahwa Layanan masih nilai pinjaman yang harus diganti pengguna.
 

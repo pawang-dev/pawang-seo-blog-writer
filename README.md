@@ -1,8 +1,8 @@
-# Penulis Blog SEO — Claude Skill Bahasa Indonesia
+# Penulis Blog SEO (Claude Skill Bahasa Indonesia)
 
 Skill untuk Claude Code dan Claude.ai yang mengubah bahan mentah (URL, catatan, transkrip video, artikel pesaing, atau sekadar ide topik) menjadi artikel blog SEO berbahasa Indonesia yang enak dibaca, lengkap dengan semua kolom CMS.
 
-Dikembangkan oleh [Pawang.dev](https://www.pawang.dev) — website, SEO, dashboard Google Sheets, dan otomasi untuk pemilik usaha.
+Dikembangkan oleh [Pawang.dev](https://www.pawang.dev), layanan website, SEO, dashboard Google Sheets, dan otomasi untuk pemilik usaha.
 
 ## Hasil yang kamu dapat
 
@@ -21,6 +21,7 @@ Satu prompt menghasilkan:
 ## Cara kerja
 
 - Menulis dengan ritme kalimat bervariasi, kata konkret, dan struktur hook → janji → isi → langkah selanjutnya.
+- Melarang em dash dan en dash di seluruh keluaran.
 - Membuang frasa klise ("di era digital saat ini", "perlu dicatat bahwa", dan sejenisnya).
 - Tidak mengarang pengalaman, klien, atau angka. Bila bahan tidak memuat pengalaman nyata, skill menaruh penanda `[ISI PENGALAMAN NYATA: ...]` untuk kamu isi.
 
